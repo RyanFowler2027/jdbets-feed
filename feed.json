@@ -1,27 +1,41 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:46:22.573Z",
+  "updatedAt": "2027-01-01T17:37:14.708Z",
   "channel": "@JDBetsHQ",
   "trackingSince": "2026-12-23",
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "video": {
-      "id": "LrK5cb-OGi4",
-      "title": "DAILY PROFIT HUNT BREAKDOWNS | THURSDAY MONEY CHASERS",
-      "url": "https://www.youtube.com/watch?v=LrK5cb-OGi4"
+      "id": "uKKRRPekbQA",
+      "title": "DAILY PROFIT HUNT BREAKDOWNS | FRIDAY MONEY CHASERS",
+      "url": "https://www.youtube.com/watch?v=uKKRRPekbQA"
     },
-    "pickCount": 22,
-    "summary": "22 plays on New Year's Eve: 1 college football under, 4 NBA, 5 college hoops and 12 NHL; he passed on the NFL.",
+    "pickCount": 16,
+    "summary": "16 clearly identified plays on New Year's Day: 3 college football favorites, 3 NBA props, 2 college basketball unders and 8 NHL plays.",
     "picksBySport": [
       {
         "sport": "College football",
         "picks": [
           {
-            "pick": "Under 47.5",
-            "odds": null,
-            "matchup": "FLA vs NEB",
-            "betType": "total",
-            "note": "Tampa bowl game."
+            "pick": "Notre Dame -10",
+            "odds": "-108",
+            "matchup": "IOWA vs ND",
+            "betType": "spread",
+            "note": "Saved on ProphetX after buying down from -10.5."
+          },
+          {
+            "pick": "Georgia -16.5",
+            "odds": "-122",
+            "matchup": "BYU vs UGA",
+            "betType": "spread",
+            "note": "Bought down from -17.5; Novig."
+          },
+          {
+            "pick": "Texas -3",
+            "odds": "-125",
+            "matchup": "TEX vs WAKE",
+            "betType": "spread",
+            "note": "Bought down from -3.5; ProphetX. Rose Bowl."
           }
         ]
       },
@@ -29,31 +43,25 @@
         "sport": "NBA",
         "picks": [
           {
-            "pick": "Charlotte +9",
+            "pick": "Daniss Jenkins over 4.5 assists",
             "odds": null,
-            "matchup": "SA @ CHA",
-            "betType": "spread",
-            "note": "First quoted Spurs -9.5, then took Charlotte +9."
-          },
-          {
-            "pick": "Naz Reid over (~28.5) points + rebounds + assists",
-            "odds": null,
-            "matchup": "SA @ CHA",
+            "matchup": "ORL @ DET",
             "betType": "prop",
-            "note": "Captions unclear. Final take cited a 10-point difference (38 vs. 28), which matches PRA; he also liked rebounds + assists at 10.5. Read 6.5 as the sheet score. ESPN PRA line 28.5."
+            "note": "Quoted 113 on Novig without a clear sign; ESPN's price suggests -113, but the sign was not stated. ESPN assists line 4.5."
           },
           {
-            "pick": "Rudy Gobert over (~27.5) points + rebounds + assists",
+            "pick": "Jaylen Brown over 1.5 threes",
             "odds": null,
-            "matchup": "DEN @ MIN",
+            "matchup": "PHI @ MIL",
             "betType": "prop",
-            "note": "Market and line not stated clearly. Discussed PRA 35 vs. 27 and points + rebounds 31 vs. 24; recorded as PRA. ESPN PRA line 27.5; points + rebounds 24.5."
+            "note": "Captioned 'Braun'; took two threes. Only matching player on the PHI/MIL ESPN rosters is Philadelphia's Jaylen Brown. Quoted 104 on Novig; sign not stated."
           },
           {
-            "pick": "New Orleans +12",
+            "pick": "Tyrese Maxey over 4.5 assists",
             "odds": null,
-            "matchup": "LAL @ NO",
-            "betType": "spread"
+            "matchup": "PHI @ MIL",
+            "betType": "prop",
+            "note": "Captioned 'maxi'; took five assists. Quoted 120 on Novig; sign not stated."
           }
         ]
       },
@@ -61,37 +69,18 @@
         "sport": "College basketball",
         "picks": [
           {
-            "pick": "Central Arkansas -6.5",
-            "odds": "-110",
-            "matchup": "FGCU @ CARK",
-            "betType": "spread",
-            "note": "Dropped from -7 to -6.5; locked in at Hard Rock."
-          },
-          {
-            "pick": "West Georgia +5.5",
-            "odds": "-110",
-            "matchup": "WGA @ LIP",
-            "betType": "spread",
-            "note": "Hard Rock."
-          },
-          {
-            "pick": "Over (~153.5)",
+            "pick": "Under (~133.5)",
             "odds": null,
-            "matchup": "FIU @ NMSU",
+            "matchup": "MRMK @ MAN",
             "betType": "total",
-            "note": "Total not stated; ESPN line 153.5."
+            "note": "Total not stated; ESPN line 133.5."
           },
           {
-            "pick": "South Alabama +8.5",
+            "pick": "Under (~155.5)",
             "odds": null,
-            "matchup": "USA @ MRSH",
-            "betType": "spread"
-          },
-          {
-            "pick": "Gonzaga -32.5",
-            "odds": null,
-            "matchup": "COR @ GONZ",
-            "betType": "spread"
+            "matchup": "DRKE @ MUR",
+            "betType": "total",
+            "note": "Took the under while discussing Drake and Murray State. Captions mention numbers including 135, which do not match ESPN; used ESPN line 155.5."
           }
         ]
       },
@@ -99,185 +88,137 @@
         "sport": "NHL",
         "picks": [
           {
-            "pick": "Over (~6.5)",
+            "pick": "Roman Josi over 2.5 shots on goal",
             "odds": null,
-            "matchup": "CAR @ DET",
+            "matchup": "FLA @ NSH",
+            "betType": "prop",
+            "note": "Whisper heard Josi at 122 on Novig; sign not stated."
+          },
+          {
+            "pick": "Seth Jones over 1.5 shots on goal",
+            "odds": null,
+            "matchup": "FLA @ NSH",
+            "betType": "prop",
+            "note": "Saved as one of two shots-on-goal plays. Price quoted included 138 on ProphetX; sign not stated."
+          },
+          {
+            "pick": "Cutter Gauthier over 3.5 shots on goal",
+            "odds": null,
+            "matchup": "NJ @ ANA",
+            "betType": "prop",
+            "note": "Said Gauthier would need four shots on a 3.5 line. Quoted 122; sign not stated."
+          },
+          {
+            "pick": "Under (~6.5)",
+            "odds": null,
+            "matchup": "PHI @ SJ",
             "betType": "total",
             "note": "Total not stated; ESPN line 6.5."
           },
           {
-            "pick": "Sebastian Aho over 1.5 points",
+            "pick": "Will Smith over (~0.5) points",
             "odds": null,
-            "matchup": "CAR @ DET",
+            "matchup": "PHI @ SJ",
             "betType": "prop",
-            "note": "Said he would stick with two points, likely Aho. ESPN line 1.5."
+            "note": "Points line not stated; ESPN line 0.5."
           },
           {
-            "pick": "Seth Jarvis over 0.5 points",
-            "odds": "-129",
-            "matchup": "CAR @ DET",
-            "betType": "prop"
-          },
-          {
-            "pick": "Noah Dobson over 1.5 shots on goal",
-            "odds": "+135",
-            "matchup": "MTL @ TB",
+            "pick": "Macklin Celebrini over (~0.5) assists",
+            "odds": null,
+            "matchup": "PHI @ SJ",
             "betType": "prop",
-            "note": "Said he would take a stab at two shots (135, read as +135). Later said no to other, higher-priced props in this game; recorded Dobson as kept."
+            "note": "Captioned 'Celebrating'; chose him for assists along with Will Smith points. Assists line not stated; ESPN line 0.5."
           },
           {
             "pick": "Over (~6.5)",
             "odds": null,
-            "matchup": "WSH @ CBJ",
+            "matchup": "MIN @ PIT",
             "betType": "total",
             "note": "Total not stated; ESPN line 6.5."
           },
           {
-            "pick": "Aliaksei Protas over 1.5 shots on goal",
+            "pick": "Quinn Hughes over (~2.5) shots on goal",
             "odds": null,
-            "matchup": "WSH @ CBJ",
+            "matchup": "MIN @ PIT",
             "betType": "prop",
-            "note": "Captioned '36 on five'; ESPN line 1.5."
-          },
-          {
-            "pick": "Aliaksei Protas over 0.5 points",
-            "odds": null,
-            "matchup": "WSH @ CBJ",
-            "betType": "prop"
-          },
-          {
-            "pick": "Pierre-Luc Dubois over 0.5 points",
-            "odds": null,
-            "matchup": "WSH @ CBJ",
-            "betType": "prop"
-          },
-          {
-            "pick": "Matvei Gridin over 0.5 points",
-            "odds": null,
-            "matchup": "WPG @ CGY",
-            "betType": "prop",
-            "note": "Captioned 'griding'. Points line not stated; ESPN line 0.5."
-          },
-          {
-            "pick": "Matt Coronato over 0.5 points",
-            "odds": null,
-            "matchup": "WPG @ CGY",
-            "betType": "prop",
-            "note": "Captioned 'Coronado'; 'one on a five' read as one point on 0.5."
-          },
-          {
-            "pick": "Over (~5.5)",
-            "odds": null,
-            "matchup": "NYR @ DAL",
-            "betType": "total",
-            "note": "Total not stated; ESPN line 5.5."
-          },
-          {
-            "pick": "Wyatt Johnston over 1.5 points",
-            "odds": null,
-            "matchup": "NYR @ DAL",
-            "betType": "prop",
-            "note": "Captions unclear. Agreed right after discussing two points on 1.5; also mentioned 3.5 shots on goal at +156."
+            "note": "Discussed Quinn Hughes in the shots section; he did not state the market line. ESPN line 2.5. Declined Brock Faber as too pricey."
           }
         ]
       }
     ],
     "parlay": {
       "legs": 10,
-      "odds": "+1103",
+      "odds": "+943",
       "counted": false,
-      "note": "10-leg college basketball moneyline parlay at +1103. He also made a 7-leg NBA moneyline parlay at +1203. Parlays don't count toward his record."
+      "note": "10-leg moneyline parlay at +943: Celtics, Rockets, Raptors, Pistons, 76ers, Spurs, Georgia, Notre Dame, Texas and Siena. Parlays don't count toward his record."
     }
   },
   "yesterday": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "video": {
-      "id": "Q0Tncts9Jgo",
-      "title": "DAILY PROFIT HUNT BREAKDOWNS | WEDNESDAY MONEY CHASERS",
-      "url": "https://www.youtube.com/watch?v=Q0Tncts9Jgo"
+      "id": "LrK5cb-OGi4",
+      "title": "DAILY PROFIT HUNT BREAKDOWNS | THURSDAY MONEY CHASERS",
+      "url": "https://www.youtube.com/watch?v=LrK5cb-OGi4"
     },
     "record": {
-      "wins": 6,
-      "losses": 11,
+      "wins": 13,
+      "losses": 9,
       "pushes": 0
     },
-    "summary": "6-11 with 3 voids. College basketball went 3-2, and the NBA went 0-4 with one void.",
+    "summary": "13-9-0. NHL went 8-4, college basketball 2-3, NBA 2-2 and college football 1-0.",
     "highlights": [
-      "George Mason -8.5 covered (87-74).",
-      "Fordham +5.5 won outright, 91-82.",
-      "South Florida +3.5 won outright, 88-87.",
-      "Oilers-Bruins Under 6.5 hit (5 goals).",
-      "McDavid had 2 points and Eberle 3 shots on goal."
+      "Florida-Nebraska Under 47.5 hit with 40 points (Nebraska 22, Florida 18).",
+      "Gonzaga -32.5 won 112-66, and South Alabama +8.5 won outright, 73-70.",
+      "Pelicans +12 lost by only 5 (116-111); Rudy Gobert had 40 points, rebounds and assists.",
+      "All three NHL overs hit: Hurricanes-Red Wings 8 goals, Capitals-Blue Jackets 11 and Rangers-Stars 9.",
+      "Aliaksei Protas hit both his shots and points props (4 shots, 3 points); Wyatt Johnston had 3 points."
     ],
     "misses": [
-      "Fiesta Bowl Over 61 finished with 53 (Utah 35, Miami 18).",
-      "Bulls +11.5 lost by 15 (115-100), and both NBA overs missed.",
-      "Temple-Rice Over 152 finished with 119.",
-      "Louisville-Virginia Tech Under went to 164.",
-      "Little Rock -8.5 won by only 2 (90-88).",
-      "Verhaeghe, Doan and Draisaitl missed their points props."
+      "Charlotte +9 lost by 22 (115-93), and Naz Reid had 26 points, rebounds and assists, under 28.5.",
+      "FIU-New Mexico State Over missed by half a point: 153 against the ESPN line of 153.5.",
+      "Central Arkansas -6.5 lost 67-64, and West Georgia +5.5 lost by 9 (83-74).",
+      "Sebastian Aho and Seth Jarvis missed their points props, and Noah Dobson had no shots on goal."
     ],
-    "parlayNote": "His +747 moneyline parlay hit. All 7 named legs won. Parlays don't count toward his record."
+    "parlayNote": "Both parlays lost. The college basketball parlay at +1103 hit 7 of 10 legs, and the NBA parlay at +1203 hit 6 of 7. Parlays don't count toward his record."
   },
   "record": {
     "since": "2026-12-23",
-    "wins": 52,
-    "losses": 71,
+    "wins": 65,
+    "losses": 80,
     "pushes": 1,
-    "pct": 42,
-    "note": "Down from 46-60-1 before Wednesday's picks. Pushes, voids and parlays are not counted in the win percentage."
+    "pct": 45,
+    "note": "Up from 52-71-1 before Thursday's picks were graded. Pushes, voids and parlays are not counted in the win percentage."
   },
   "agreesWithApp": [
     {
-      "pick": "Charlotte +9",
-      "sport": "NBA",
-      "appPick": "Charlotte +8.5",
-      "appBand": "Best Bet",
-      "appConfidence": 8.3,
-      "bestBet": true
-    },
-    {
-      "pick": "Pelicans +12",
-      "sport": "NBA",
-      "appPick": "Pelicans +12.5",
-      "appBand": "Mid",
-      "appConfidence": 5.9,
-      "bestBet": false
-    },
-    {
-      "pick": "Hurricanes-Red Wings Over",
+      "pick": "Wild-Penguins Over (~6.5)",
       "sport": "NHL",
-      "appPick": "Over 6.5",
+      "appPick": "Over 6.5 (-112)",
       "appBand": "Low",
-      "appConfidence": 3.9,
+      "appConfidence": 2,
       "bestBet": false,
-      "note": "The app's Best Bet here is Red Wings +1.5."
-    },
-    {
-      "pick": "Capitals-Blue Jackets Over",
-      "sport": "NHL",
-      "appPick": "Over 6.5",
-      "appBand": "Low",
-      "appConfidence": 2.3,
-      "bestBet": false,
-      "note": "The app's Best Bet here is Blue Jackets +1.5."
-    },
-    {
-      "pick": "Rangers-Stars Over",
-      "sport": "NHL",
-      "appPick": "Over 5.5",
-      "appBand": "Low",
-      "appConfidence": 3.1,
-      "bestBet": false,
-      "note": "The app's Best Bet here is Rangers +1.5."
+      "note": "MIN @ PIT."
     }
   ],
-  "disagreements": [],
+  "disagreements": [
+    {
+      "pick": "Flyers-Sharks Under (~6.5)",
+      "sport": "NHL",
+      "appPick": "Over 6.5 (+105)",
+      "appBand": "Low",
+      "appConfidence": 3.2,
+      "bestBet": false,
+      "note": "PHI @ SJ."
+    }
+  ],
   "notes": [
-    "Charlotte +9 is the only consensus play that is an app Best Bet. No direct disagreements were found in the same markets.",
+    "Unclear, not counted: CBB UIC @ BEL. The sheet showed 10.0 to the under (ESPN total 135.5); JD said 'All right. Sure.' and then '4.4. No thanks.' No clear commitment.",
+    "Unclear, not counted: NHL MIN @ PIT. JD took two player points overs without naming the players. He said the prices changed from +180 and +190 to +129 and -103.",
+    "JD counted 19 plays today: 3 college football, 3 NBA, 3 college basketball and 10 NHL. The 16 clearly identified plays are listed.",
     "The app has no open picks for JD's college football or college basketball games, and none that match his player props.",
-    "Several prop markets and lines were unclear in the captions; those picks are marked with notes.",
-    "Second parlay: 7-leg NBA moneyline parlay at +1203 (Spurs, Cavaliers, Hawks, Timberwolves, Nets, Lakers, Thunder).",
+    "Where JD did not state a line, the ESPN line was used; those picks show the line in parentheses and are noted.",
+    "12/31 discrepancy: In the 1/1 video, JD reported college basketball at 3-2 for a 14-8 day. This log has college basketball 2-3 and the day 13-9; CFB 1-0, NBA 2-2 and NHL 8-4 match. FIU @ NMSU finished with 153 points, half a point under the ESPN line of 153.5 used because JD did not state a total. No missed or extra play was identifiable, so the log was not changed.",
+    "JD's latest X post (Dec 29, 12:28 AM ET) shows 12/28 as 14-6-1 over 21 plays. This log has 13-6-1 over 20 straight plays; the difference equals his winning 12/28 parlay, which this tracker does not count. No X post for 12/31 was found.",
     "Parlays are not counted in JD's record."
   ],
   "history": [
@@ -370,6 +311,17 @@
         "id": "Q0Tncts9Jgo",
         "title": "DAILY PROFIT HUNT BREAKDOWNS | WEDNESDAY MONEY CHASERS",
         "url": "https://www.youtube.com/watch?v=Q0Tncts9Jgo"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "wins": 13,
+      "losses": 9,
+      "pushes": 0,
+      "video": {
+        "id": "LrK5cb-OGi4",
+        "title": "DAILY PROFIT HUNT BREAKDOWNS | THURSDAY MONEY CHASERS",
+        "url": "https://www.youtube.com/watch?v=LrK5cb-OGi4"
       }
     }
   ]
